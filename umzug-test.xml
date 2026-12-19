@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>InnoWhisper Umzug (Test)</title>
+    <link>https://github.com/temutluer-glitch/innowhisper</link>
+    <description>Test-Liste für den Umzugshelfer; nur in den Einstellungen von Timurs alter App eingetragen</description>
+    <language>de</language>
+  
+
+    <item>
+      <title>Version 1.4.0</title>
+      <pubDate>Sat, 19 Dec 2026 12:22:43 GMT</pubDate>
+      <sparkle:version>1000</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/temutluer-glitch/innowhisper/releases/tag/umzug-v1.4.0-app-2.0.0</link>
+      <description><![CDATA[<p>Neue Version von InnoWhisper.</p>]]></description>
+      <enclosure
+        url="https://github.com/temutluer-glitch/innowhisper/releases/download/umzug-v1.4.0-app-2.0.0/InnoWhisper-Umzug-1.4.0.zip"
+        type="application/octet-stream"
+        sparkle:edSignature="z09HPtgHQtX/qb0b1E8SGBV/rHXGmHqx7kRwzZPIk46dk3gz+N959r+UKnt+oyeTNT9l9MhNBn76D9nkSIL0BQ==" length="3730300" />
+    </item>
+  </channel>
+</rss>
