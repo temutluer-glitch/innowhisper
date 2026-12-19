@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>InnoWhisper</title>
+    <link>https://github.com/temutluer-glitch/innowhisper</link>
+    <description>InnoWhisper Update-Liste</description>
+    <language>de</language>
+  
+
+    <item>
+      <title>Version 2.0.0</title>
+      <pubDate>Sat, 19 Dec 2026 12:21:33 GMT</pubDate>
+      <sparkle:version>2000</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>vorab</sparkle:channel>
+      <link>https://github.com/temutluer-glitch/innowhisper/releases/tag/v2.0.0</link>
+      <description><![CDATA[<p>Erste Fassung der neuen InnoWhisper (Vorabversion).</p>]]></description>
+      <enclosure
+        url="https://github.com/temutluer-glitch/innowhisper/releases/download/v2.0.0/InnoWhisper-2.0.0.zip"
+        type="application/octet-stream"
+        sparkle:edSignature="TxoRVEaqVo1ETWf710JKR3UU4/WKTTqp/HL5Xpm5ECi3ZRVQNxEe9Q1w16dElNfHA15Z1cw09SFN8rMJ7NLYDg==" length="2752735" />
+    </item>
+  </channel>
+</rss>
