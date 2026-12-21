@@ -9,7 +9,7 @@
 
     <item>
       <title>Version 1.4.0</title>
-      <pubDate>Mon, 21 Dec 2026 07:50:58 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:25:02 GMT</pubDate>
       <sparkle:version>1000</sparkle:version>
       <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -18,7 +18,7 @@
       <enclosure
         url="https://github.com/temutluer-glitch/innowhisper/releases/download/umzug-v1.4.0-app-2.0.0/InnoWhisper-Umzug-1.4.0.zip"
         type="application/octet-stream"
-        sparkle:edSignature="xqi1ueZ5vy1xiG+cE9v3BQztXVNgEz+g+d65nwu6XtQ8YIHgrncDwvJIZ3YmBWvDwfxzqIdt6q9JHpH1okVHCg==" length="3730351" />
+        sparkle:edSignature="3Q9XjIshajfDWCi2K3vWeQzi+gi4uweQY1yqR8kKPp21QECZrrIfjmk7fWm5UlQDn2RYUX8dADZTAAxkgb7JDA==" length="3730652" />
     </item>
   </channel>
 </rss>
