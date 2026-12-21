@@ -53,5 +53,21 @@
         type="application/octet-stream"
         sparkle:edSignature="HxhW5NoggqNr1iggCc5OLXwxXx2aJGpbGgTa8pEXmIqIYkEhinrHAQkoJEe5UKbOsA4s50XGODajKfR037f8CQ==" length="2753225" />
     </item>
+  
+
+    <item>
+      <title>Version 2.0.3</title>
+      <pubDate>Mon, 21 Dec 2026 09:00:57 GMT</pubDate>
+      <sparkle:version>2003</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>vorab</sparkle:channel>
+      <link>https://github.com/temutluer-glitch/innowhisper/releases/tag/v2.0.3</link>
+      <description><![CDATA[<p>Testversion 2.0.3: zweiter Test des automatischen Einbaus.</p>]]></description>
+      <enclosure
+        url="https://github.com/temutluer-glitch/innowhisper/releases/download/v2.0.3/InnoWhisper-2.0.3.zip"
+        type="application/octet-stream"
+        sparkle:edSignature="hTgKHdBxUKSUyjsd1AeUAsWYlMNAvf+4f7LgoKEQGuy5tLEwBs+me5Nf3QbRqUGWyNSOfOByeX580NPplzj/CQ==" length="2753240" />
+    </item>
   </channel>
 </rss>
