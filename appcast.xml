@@ -69,5 +69,21 @@
         type="application/octet-stream"
         sparkle:edSignature="hTgKHdBxUKSUyjsd1AeUAsWYlMNAvf+4f7LgoKEQGuy5tLEwBs+me5Nf3QbRqUGWyNSOfOByeX580NPplzj/CQ==" length="2753240" />
     </item>
+  
+
+    <item>
+      <title>Version 2.0.4</title>
+      <pubDate>Mon, 21 Dec 2026 09:40:35 GMT</pubDate>
+      <sparkle:version>2004</sparkle:version>
+      <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>vorab</sparkle:channel>
+      <link>https://github.com/temutluer-glitch/innowhisper/releases/tag/v2.0.4</link>
+      <description><![CDATA[<p>Testversion 2.0.4: Der Hinweis nach einem Update bleibt jetzt 10 Sekunden stehen.</p>]]></description>
+      <enclosure
+        url="https://github.com/temutluer-glitch/innowhisper/releases/download/v2.0.4/InnoWhisper-2.0.4.zip"
+        type="application/octet-stream"
+        sparkle:edSignature="A1bNAv+L9HNWc9W2d3JhYGupqYQJtKNCo2h+X8Qx4xt4a/qJi2xNMCN+swGQUsKHhuNoixWRavKCNzgb3OjZCA==" length="2753715" />
+    </item>
   </channel>
 </rss>
