@@ -101,5 +101,21 @@
         type="application/octet-stream"
         sparkle:edSignature="8ooVy9qmVWXeJvOpxqIr3cciBr9LL0Ln6QsDXfCpTZpjVoigRCdultUT0UtBVrdo6FiNNvQGus2xrj83YLb+Bg==" length="2753908" />
     </item>
+  
+
+    <item>
+      <title>Version 2.0.7</title>
+      <pubDate>Wed, 23 Dec 2026 12:29:52 GMT</pubDate>
+      <sparkle:version>2007</sparkle:version>
+      <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>vorab</sparkle:channel>
+      <link>https://github.com/temutluer-glitch/innowhisper/releases/tag/v2.0.7</link>
+      <description><![CDATA[<p>Testversion 2.0.7: Updates unterbrechen kein Diktat und keine offene Bearbeitung mehr, Tastenkürzel bleiben immer aktiv.</p>]]></description>
+      <enclosure
+        url="https://github.com/temutluer-glitch/innowhisper/releases/download/v2.0.7/InnoWhisper-2.0.7.zip"
+        type="application/octet-stream"
+        sparkle:edSignature="rgqU3624pMCd64xLRlO4Gy9V30ELefdAeXPXUteWegSPQ0PlnnxRULq7wVU8Kj4lxhfvbhJTzOhOj4GKrY55Dg==" length="2756159" />
+    </item>
   </channel>
 </rss>
